@@ -20,3 +20,5 @@ Descrição das operações feitas ao longo do projeto.
 * SPRINT 2 - gestão das issues
 * SPRINT 2 - criação dos arquivos
 * SPRINT 2 - gerenciamento do projeto
+* SPRINT 2 - união do branch com o main
+
