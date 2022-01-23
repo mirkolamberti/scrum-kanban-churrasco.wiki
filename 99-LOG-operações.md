@@ -12,3 +12,4 @@ Descrição das operações feitas ao longo do projeto.
 * revisão e aceitação dos pedidos
 * união dos branches com o main
 * cancelamento branches para limpeza da lista em Code
+SPRINT 2 - criação pasta e documento de definição
