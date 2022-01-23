@@ -12,4 +12,8 @@ Descrição das operações feitas ao longo do projeto.
 * revisão e aceitação dos pedidos
 * união dos branches com o main
 * cancelamento branches para limpeza da lista em Code
-SPRINT 2 - criação pasta e documento de definição
+* SPRINT 2 - criação pasta e documento de definição
+* Criação do projeto SCRUM Churrasco com as colunas e automações
+* Novo banch sprint2-preparacao-churrasco
+* SPRINT 2 - nova issue para comprar comida
+
