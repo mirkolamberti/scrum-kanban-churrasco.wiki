@@ -16,4 +16,5 @@ Descrição das operações feitas ao longo do projeto.
 * Criação do projeto SCRUM Churrasco com as colunas e automações
 * Novo banch sprint2-preparacao-churrasco
 * SPRINT 2 - nova issue para comprar comida
-
+* SPRINT 2 - novas issues para o projeto
+* SPRINT 2 - gestão das issues
