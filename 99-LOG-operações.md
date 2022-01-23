@@ -4,3 +4,11 @@ Descrição das operações feitas ao longo do projeto.
 * Criação do repositório e configuração arquivo README.md
 * Adicionados colaboradores João e Vict
 * Gerado arquivo Definições iniciais com explicação do projeto
+* SPRINT 1 - criação pasta e documento de definição
+* João faz um novo branch de todo o repositório sprint1-eq1_...
+* Vict faz um novo branch de todo o repositório sprint1-eq2_...
+* SPRINT 1 - João e Vict colocam os arquivos com os arquivos cada um no próprio branch
+* SPRINT 1 - Pull request para união dos branches novos ao main
+* revisão e aceitação dos pedidos
+* união dos branches com o main
+* cancelamento branches para limpeza da lista em Code
