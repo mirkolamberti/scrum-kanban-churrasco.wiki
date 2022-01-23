@@ -18,3 +18,5 @@ Descrição das operações feitas ao longo do projeto.
 * SPRINT 2 - nova issue para comprar comida
 * SPRINT 2 - novas issues para o projeto
 * SPRINT 2 - gestão das issues
+* SPRINT 2 - criação dos arquivos
+* SPRINT 2 - gerenciamento do projeto
