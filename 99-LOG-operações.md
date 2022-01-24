@@ -25,5 +25,7 @@ Descrição das operações feitas ao longo do projeto.
 * SPRINT 3 - criação pasta e documento de definição
 * Criação do projeto KANBAN Churrasco com colunas e automação
 * SPRINT 3 - geração dos pedidos
+* SPRINT 3 - execuação dos pedidos
+* SPRINT 3 - atualização arquivo de relatório no branch SPRINT 3
 
 
